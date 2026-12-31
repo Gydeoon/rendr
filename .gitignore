@@ -1,0 +1,11 @@
+# Local footage, models, renders and caches
+/.local/
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+node_modules/
+/dist/
+/src-tauri/target/
+/Rendr.exe
